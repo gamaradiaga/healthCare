@@ -1,0 +1,42 @@
+/* TYPOGRAPHY */
+@font-face {
+  font-family: 'myFont';
+  src:
+    local('Amazon Ember') url('../fonts/AmazonEmber_Rg.ttf'),
+    format('trueType');
+  font-weight: bold;
+}
+
+/* VARIABLES */
+:root {
+  --BLACK: #000;
+  --WHITE: #fff;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: myFont;
+  font-size: 16px;
+  background-color: var(--BLACK);
+  color: var(--WHITE);
+  width: 100%;
+  height: 100vh;
+  place-content: center;
+}
+
+h1 {
+  font-size: 4rem;
+  text-align: center;
+}
+
+p {
+  font-size: 1.8rem;
+  text-align: center;
+}

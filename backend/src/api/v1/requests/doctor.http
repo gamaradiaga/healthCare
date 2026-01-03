@@ -1,0 +1,59 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /doctors
+@userId = /66e747e0db729e1d72ac74f3
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL DOCTORS
+GET {{api}}{{endpoint}}
+
+### GET ONE DOCTOR
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET DOCTOR
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "dni": "0801-1973-01542",
+    "fullname": "Gonzalo Maradiaga Solano",
+    "email": "gonzalo.maradiaga@icloud.com",
+    "phone": "(504) 9999-9999",
+    "address": "Colonia Miraflores, Call Principal, Casa 2119",
+    "birth": "16/03/1973",
+    "gender": "masculino",
+    "city": "Tegucigalpa",
+    "clinic": "Clínica Principal",
+    "room": 7,
+    "specialities": ["Neurología"],
+    "schedule": [true, false, true, false, true],
+    "timetable": ["08:00-12:00", "08:00-12:00", "13:00-17:00", "13:00-17:00", "13:00-17:00"],
+    "fee": 1500.00,
+    "isActive": true
+}
+
+### UPDATE DOCTOR
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "dni": "0801-1973-01542",
+    "fullname": "Gonzalo Maradiaga Solano",
+    "email": "gonzalo.maradiaga@icloud.com",
+    "phone": "(504) 9999-9999",
+    "address": "Colonia Miraflores, Call Principal, Casa 2119",
+    "birth": "16/03/1973",
+    "gender": "masculino",
+    "city": "Tegucigalpa",
+    "clinic": "Clínica Principal",
+    "room": 7,
+    "specialities": ["Neurología"],
+    "schedule": [true, false, true, false, true],
+    "timetable": ["08:00-12:00", "08:00-12:00", "13:00-17:00", "13:00-17:00", "13:00-17:00"],
+    "fee": 1950.00,
+    "isActive": true
+}
+
+### DELETE DOCTOR
+DELETE {{api}}{{endpoint}}{{userId}}

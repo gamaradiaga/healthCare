@@ -1,0 +1,31 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /status
+@userId = /66e27caac53729620a6db988
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL STATUS
+GET {{api}}{{endpoint}}
+
+### GET ONE STATUS
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET STATUS
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "status": "pendiente"
+}
+
+### UPDATE STATUS
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "status": "tercerox"
+}
+
+### DELETE STATUS
+DELETE {{api}}{{endpoint}}{{userId}}

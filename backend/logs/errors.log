@@ -1,0 +1,206 @@
+11-09-2024	20:39:30	bfb9b7e4-5b0f-436f-814c-e7100a0416e7	CastError: Cast to ObjectId failed for value "genders" (type string) at path "_id" for model "Gender"	GET	/genders	undefined
+11-09-2024	22:02:24	56089fba-63fd-4537-bf53-d4ffa902f3b4	NotFoundError: Document with that ID not found!	GET	/api/v1/genders/660d915b8363633abb87b5da	undefined
+11-09-2024	22:06:32	9a8a218d-de61-4c73-8135-b7824bb1e8a3	ValidationError: Gender validation failed: gender: A gender must have only letters [a-z]	POST	/api/v1/genders	undefined
+11-09-2024	22:06:45	5073ede1-eb24-44d0-90b1-d7d5ac468a71	ValidationError: Gender validation failed: gender: A gender must have less or equal than 10 characters	POST	/api/v1/genders	undefined
+11-09-2024	22:06:55	16b08084-e5d0-4df6-8f20-75c8a6b43ef3	ValidationError: Gender validation failed: gender: A gender must have more or equal than 4 characters	POST	/api/v1/genders	undefined
+11-09-2024	22:07:01	2e7b6b3c-beef-4077-b851-9757e7f08cf8	ValidationError: Gender validation failed: gender: A gender must have a name	POST	/api/v1/genders	undefined
+11-09-2024	22:07:20	a0a50c76-60de-4766-9d18-7e44f9c0d684	ReferenceError: httpDtatusCodes is not defined	POST	/api/v1/genders	undefined
+11-09-2024	22:08:32	07c90f61-df1e-4338-9e3d-a57a526729ba	MongoServerError: E11000 duplicate key error collection: healthCare.genders index: gender_1 dup key: { gender: "femenino" }	POST	/api/v1/genders	undefined
+11-09-2024	22:09:26	1c55389b-0650-4f2a-a6a9-41e125a7bde0	MongoServerError: E11000 duplicate key error collection: healthCare.genders index: gender_1 dup key: { gender: "femenino" }	POST	/api/v1/genders	undefined
+11-09-2024	22:09:37	faa73db9-2404-4986-8f9e-fafed6c0dd94	ReferenceError: httpDtatusCodes is not defined	POST	/api/v1/genders	undefined
+11-09-2024	22:09:54	7ef1f658-966d-43c9-a7bd-0523461c2c43	MongoServerError: E11000 duplicate key error collection: healthCare.genders index: gender_1 dup key: { gender: "masculino" }	POST	/api/v1/genders	undefined
+11-09-2024	22:14:05	137be7b2-2bd5-4ee9-8e2c-ab98f3eb3041	ReferenceError: httpDtatusCodes is not defined	PATCH	/api/v1/genders/66e268f884237bc87522d0ac	undefined
+11-09-2024	22:38:49	07101c06-8e52-4d4c-9154-20b94333e53d	NotFoundError: Document with that ID not found!	GET	/api/v1/genders/6664885a7765e5eaf9b0989e	undefined
+11-09-2024	23:18:03	2665eec0-82fe-4f8f-8e77-88fbb0de8aff	ReferenceError: Status is not defined	GET	/api/v1/status	undefined
+11-09-2024	23:19:34	05d34160-6bec-4348-a13f-0478a8cb2de4	NotFoundError: Document with that ID not found!	GET	/api/v1/status/66e271a35609b856698f307d	undefined
+11-09-2024	23:19:52	7d0dd269-709d-4767-9439-dbb3e9e5abf1	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:02	471b63fc-28c4-4cfe-86cd-21137fe698cd	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:08	178758ce-8ca0-41dc-b6a3-0da9348dc963	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:14	5956bcf1-4946-4b75-92bc-2e1d63f94d2e	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:31	60b43bf6-4d66-48d6-9597-243f1da4818a	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:33	8dd219cd-f2c8-4d29-89c3-d26b509605a1	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:20:39	b690fa4b-1225-49bd-9b05-e454a998b768	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:22:46	7dd1af6a-fc79-47e3-9740-c0ee095ec6b2	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:25:29	891aee08-ccb8-4273-ae96-c32d12245193	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:28:28	92ca16d8-47f3-4028-afe3-103d53c22887	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:28:36	a38268f9-e7ac-41ee-bd56-d42fa3dc4ad1	ValidationError: Status validation failed: gender: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:29:22	d5c3ec28-73fc-46cb-bb42-241c3a5d78cf	ValidationError: Status validation failed: status: A status must have only lowercase letters [a-z]	POST	/api/v1/status	undefined
+11-09-2024	23:29:55	e0251f8f-73dd-4425-8e1f-6c56b87243ae	ValidationError: Status validation failed: status: A status must have only lowercase letters [a-z]	POST	/api/v1/status	undefined
+11-09-2024	23:30:02	fe9d5fa1-b612-4d1a-93db-e9e41a8d3021	ValidationError: Status validation failed: status: A status must have only lowercase letters [a-z]	POST	/api/v1/status	undefined
+11-09-2024	23:30:15	825f3c81-7c42-4998-9d08-937397057ef7	ValidationError: Status validation failed: status: A status must have a name	POST	/api/v1/status	undefined
+11-09-2024	23:30:23	a37bb474-adc3-48ae-bb3d-ca42db88c5b0	ValidationError: Status validation failed: status: A status must have only lowercase letters [a-z]	POST	/api/v1/status	undefined
+11-09-2024	23:30:32	8607dacd-d5c3-46da-883f-6e82a8fb8d78	ValidationError: Status validation failed: status: A status must have less or equal than 12 characters	POST	/api/v1/status	undefined
+11-09-2024	23:30:39	e8715734-70f6-411f-8d2a-ba0014eb0a8c	ValidationError: Status validation failed: status: A status must have more or equal than 6 characters	POST	/api/v1/status	undefined
+11-09-2024	23:58:11	3fff49ed-d8de-47c2-94c5-17d4c5de7f1b	ValidationError: Country validation failed: country: A country name must have only letters [a-zA-Z] & spaces	POST	/api/v1/countries	undefined
+12-09-2024	01:06:51	650d05f5-e703-464d-b248-c5755a88f8dd	ValidationError: City validation failed: city: A city name must have only letters [a-zA-Z], hyphens & spaces, country: A country is required & must have a name	POST	/api/v1/cities	undefined
+12-09-2024	07:52:04	77591cfc-058e-4524-a422-fa6e046c3cf2	ValidationError: City validation failed: city: A city name must have only letters [a-zA-Z], hyphens & spaces	POST	/api/v1/cities	undefined
+12-09-2024	08:12:58	2f693733-5e80-416a-9db4-b0a1352541d8	ValidationError: Role validation failed: role: A role must have more or equal than 5 characters	POST	/api/v1/roles	undefined
+12-09-2024	08:13:11	6a977d8d-90a3-485a-b8a3-d0da44f4751d	ValidationError: Role validation failed: role: A role must have only lowercase letters [a-z]	POST	/api/v1/roles	undefined
+12-09-2024	08:13:24	78065487-1912-4928-9d21-d9d7675b5054	ValidationError: Role validation failed: description: A description is required	POST	/api/v1/roles	undefined
+12-09-2024	08:14:03	0c1e11da-540c-4be8-b5f9-d9cdf18f0c5f	MongoServerError: E11000 duplicate key error collection: healthCare.roles index: role_1 dup key: { role: "admin" }	POST	/api/v1/roles	undefined
+12-09-2024	08:45:55	c0b345fe-cba6-466e-8fc7-51f59105f183	ValidationError: User validation failed: password: Password must have at least one uppercase, one lowercase, one number and one special character & length between 8-20 characters, roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	08:46:23	814f54fb-9225-4f30-a9d3-5c317cd3a157	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	08:47:12	361941ff-e801-4a40-b409-30fef8ff4b75	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:31:47	846b70d6-813f-4b2e-80af-f52da0df57e4	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:32:45	dacea9d3-48d3-4610-a98b-90ba947b57d7	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:32:56	01b92d1c-4f22-4262-97a7-a3da822fe2e5	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:32:58	7ae75501-ad76-4000-8929-5a3c6cb93d81	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:37:10	1255e8ed-97fa-4f23-9abd-4bd10ecd47df	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:46:44	ab459ae1-f867-4dde-b34e-8741d534c361	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	15:56:45	7d5a0147-340b-42dc-beeb-f11e461eae34	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+12-09-2024	16:27:54	7b8fb256-6f53-4218-9d4f-e1381b102e1e	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/66e271a35609b856698f307d	undefined
+12-09-2024	23:26:48	c3651466-cf3a-426f-9c99-d3d777970c3a	CastError: Cast to [ObjectId] failed for value "[ Promise { <pending> }, Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	PATCH	/api/v1/users/66e3668040e04daefe9838f8	undefined
+13-09-2024	22:14:44	14c419e1-b615-46ed-adad-e50bad3c257d	ValidationError: Validation failed: roles: User should have only valid roles	PATCH	/api/v1/users/66e3668040e04daefe9838f8	undefined
+13-09-2024	22:16:19	b24da5df-8a14-4913-8c8f-cc1073be8bd3	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:18:02	27e69939-fb5b-414a-9536-0f98348d577a	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:18:39	be465d8b-0be2-404f-a52e-112121ca2641	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:18:54	5866892c-7390-4c26-bd28-89f79440e29f	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:20:05	cdf4866c-9c1c-4a7c-9edf-63e38334b410	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:21:27	f4154aa4-3af2-4a12-a344-538f79cdfda8	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:22:10	d7b39ad0-26e2-4b9c-b924-9f416fbcd597	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:25:36	d96cf20a-e4d5-4193-986d-b1fb1e039c56	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:25:38	3b42f55f-d6d1-4c3f-9a5d-764d679ec968	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:25:45	82419ef4-b0e8-4161-8864-3757ab22c04c	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:40:25	9f690754-882d-416f-a77d-e08bbb5c0364	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:41:22	5af5cc48-a269-43d7-ae86-dc16b4a40b74	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:43:05	c54fd28d-f623-42f7-b9e7-ffac06625cb9	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:43:54	0a7dc22b-31e1-4a86-bd18-5ea644cb74b5	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:46:08	c6bcd6a3-fc9f-4c6f-bd14-3da9f3b899f0	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:49:24	bdf9ecd1-4034-4f66-bb03-8164917fa4d0	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:50:13	1415d868-c57a-41f0-823f-520e1bd5d74c	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:52:10	f9e08ba8-e39a-4ab3-b82a-e7715ae90601	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:53:31	87f7d18a-24d3-4262-bf35-c80e65533561	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:54:19	5dd0851f-df38-4f62-b293-e77e6bd971be	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:55:08	f3582903-f402-43eb-9d40-5fe8eda973ee	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	22:57:52	5e2f491c-625c-4127-8986-9910ff0935a1	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	23:02:59	1c7d0596-ebd5-4ab6-9d31-8493e497be05	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	23:03:54	ab30e451-b5b4-44f1-9fdc-a49e306936d0	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { undefined } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	23:06:15	3dcef77d-925c-4331-8b46-e2383db51e6a	ValidationError: User validation failed: roles.0: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	POST	/api/v1/users	undefined
+13-09-2024	23:09:09	aabdab2f-0bba-4519-84c5-0baeeaebea15	MongoServerError: E11000 duplicate key error collection: healthCare.users index: email_1 dup key: { email: "gmaradiaga@icloud.com" }	POST	/api/v1/users	undefined
+13-09-2024	23:12:29	f9b9ba62-bbe9-4406-875a-1e2cb41cdda3	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+13-09-2024	23:12:50	942c5235-4ccc-42d7-b17c-6398d8dd26a1	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+13-09-2024	23:13:18	e480eb2c-9a08-4bce-9662-6e64903d68f2	CastError: Cast to [ObjectId] failed for value "[ Promise { <pending> } ]" (type string) at path "roles.0" because of "CastError"	PATCH	/api/v1/users/66e51aace0087bdaa76022e3	undefined
+13-09-2024	23:14:29	f617d562-cf3d-4e58-85b0-2220858420fb	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/66e51aace0087bdaa76022e3	undefined
+13-09-2024	23:15:01	239b17d2-cd96-4610-848d-8d074d5d5906	ValidationError: Validation failed: roles: User should have only valid roles	PATCH	/api/v1/users/66e51b5725ca75705c848de0	undefined
+13-09-2024	23:24:02	c27b69fa-944b-44a7-aa57-99192c2607b5	ValidationError: User validation failed: roles: User should have only valid roles	POST	/api/v1/users	undefined
+13-09-2024	23:24:18	1cdc8886-f3b4-4c15-8826-101491c9f298	ValidationError: Validation failed: roles: User should have only valid roles	PATCH	/api/v1/users/66e51b5725ca75705c848de0	undefined
+13-09-2024	23:24:33	09d536f2-4826-406a-8e7e-9e3c10eb4475	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/66e51b5725ca75705c848de0	undefined
+14-09-2024	00:39:40	09c1025b-0814-46a9-bf93-068825a98662	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	00:40:28	cf1517f3-6b91-4f24-8207-b36a5b0ebe19	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	00:43:24	00e7a008-d205-46c6-b168-d39646eb7bbd	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	00:44:18	c6e7ff6c-da5f-4a9e-8c2c-79d432730781	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	00:48:55	10cc01da-1387-41ed-99c0-8b98aaeff807	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	00:49:37	4cadf18e-fe92-4c0b-b9e7-4a9e2273bcef	TypeError: referenceId is not a function	POST	/api/v1/cities	undefined
+14-09-2024	01:05:30	0b9e1899-ca83-45bb-993a-15795337abdc	ValidationError: Validation failed: country: A country is required & must have a name	PATCH	/api/v1/cities/66e535a26f9b838f29bd7b38	undefined
+14-09-2024	01:16:50	30ab285e-63bf-4fd5-bcfa-ca54d51b7f91	ValidationError: Validation failed: country: A city should have a valid country	PATCH	/api/v1/cities/66e535a26f9b838f29bd7b38	undefined
+14-09-2024	01:39:41	305ee4fb-2589-47fa-95dd-80a8947c27fd	ValidationError: City validation failed: country: A city should have a valid country	POST	/api/v1/cities	undefined
+14-09-2024	01:40:51	b6b9d620-8744-48e2-bf03-ad8765cdaae7	ValidationError: Validation failed: country: A city should have a valid country	PATCH	/api/v1/cities/66e53defa62823493b3e85d3	undefined
+14-09-2024	12:31:56	2864a6d4-dcb5-44bb-82b4-b4af1cf6f368	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5d59b27a2aaa31a692a3b	undefined
+14-09-2024	12:33:15	aec338ac-7301-4506-bd39-bdddff30429a	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5d59b27a2aaa31a692a3b	undefined
+14-09-2024	12:38:26	aa0ee0be-7ba9-4304-9d1f-a61841f95377	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5d59b27a2aaa31a692a3b	undefined
+14-09-2024	12:39:53	de1fbe0f-78a7-4236-8c5c-fc7f982ac028	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5d59b27a2aaa31a692a3b	undefined
+14-09-2024	13:01:46	351520e8-6361-4f2e-bde7-20668aca8bda	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5d59b27a2aaa31a692a3b	undefined
+14-09-2024	13:04:29	93535f55-a456-4074-a88a-3160066a9af9	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5de20becaffdfde86ccc3	undefined
+14-09-2024	13:06:58	4a528482-6d14-4a96-babb-07a4c26e727c	NotFoundError: Document with that ID not found!	PATCH	/api/v1/users/uploads/profile/66e5de20becaffdfde86ccc3	undefined
+15-09-2024	11:11:27	84530f2d-0361-4acf-9eee-3fdcd72c3833	NotFoundError: Document with that ID not found!	GET	/api/v1/clinics/66e53defa62823493b3e85d3	undefined
+15-09-2024	11:11:54	44cd1aec-9594-44e4-b6fe-ec5c5773b930	ValidationError: Clinic validation failed: clinic: A clinic must have a name	POST	/api/v1/clinics	undefined
+15-09-2024	11:12:10	257ab3bd-2cb0-4640-8ce0-2a66093b5ec6	ValidationError: Clinic validation failed: clinic: A clinic must have more or equal than 8 characters	POST	/api/v1/clinics	undefined
+15-09-2024	11:12:30	e8039c60-0478-4594-9bd9-5e7127eb361b	ValidationError: Clinic validation failed: email: Email must be valid	POST	/api/v1/clinics	undefined
+15-09-2024	11:14:48	1308a5b9-b991-4ed2-8327-7db059e71036	ValidationError: Clinic validation failed: city: A clinic should have a valid city	POST	/api/v1/clinics	undefined
+15-09-2024	11:14:58	23d79f75-f1de-4420-bacc-bc527c2448e3	ValidationError: Clinic validation failed: city: A clinic should have a valid city	POST	/api/v1/clinics	undefined
+15-09-2024	11:15:12	f59e3356-fab3-4511-ab08-41e9a8e7d99a	ValidationError: Clinic validation failed: phone: Phone number must be valid	POST	/api/v1/clinics	undefined
+15-09-2024	11:15:35	c14debba-9e7f-42ce-bc5d-a5f4916f5ddf	ValidationError: Clinic validation failed: rooms: Cast to Number failed for value "qqq" (type string) at path "rooms"	POST	/api/v1/clinics	undefined
+15-09-2024	13:57:48	f53b5c0b-d1ee-4655-85ce-23a9826e5eb1	NotFoundError: Document with that ID not found!	GET	/api/v1/doctors/66e53defa62823493b3e85d3	undefined
+15-09-2024	13:57:56	0d6d4c4b-a155-42cb-abd9-ee1c8a37e19c	ValidationError: Doctor validation failed: birth: Cast to date failed for value "16/03/1973" (type string) at path "birth", gender: Cast to ObjectId failed for value "masculino" (type string) at path "gender" because of "BSONError", city: Cast to ObjectId failed for value "Tegucigalpa" (type string) at path "city" because of "BSONError", clinic: Cast to ObjectId failed for value "Clínica Principal" (type string) at path "clinic" because of "BSONError", dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:14:05	bcf49bed-6a6e-4fbe-96b5-ed0fce3ae9f3	ReferenceError: formatToDate is not defined	POST	/api/v1/doctors	undefined
+15-09-2024	14:16:44	60358811-67f3-4602-8c8d-1d1587f9e5a7	ValidationError: Doctor validation failed: dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:24:30	540304c8-a2a2-4e94-b14a-7fbb23582607	ValidationError: Doctor validation failed: dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:29:05	e6452f83-969f-45d6-be4e-97d05d9ca0c2	ValidationError: Doctor validation failed: dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:30:44	a1b1fdf5-c004-484a-9a3b-303c9a258ff0	ValidationError: Doctor validation failed: dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:32:45	d9c5f711-c725-4107-ab60-60c05c98ba0a	ValidationError: Doctor validation failed: dni: DNI is required, specialities: Doctor should have only valid specialities	POST	/api/v1/doctors	undefined
+15-09-2024	14:34:42	3cbc840e-8728-4ad1-9649-385292093afe	ValidationError: Doctor validation failed: dni: DNI is required	POST	/api/v1/doctors	undefined
+15-09-2024	14:36:27	d8f67670-9ca0-4b7e-bfe2-f82a13a0f859	ValidationError: Doctor validation failed: dni: DNI is required	POST	/api/v1/doctors	undefined
+15-09-2024	14:46:09	278cacd6-8cc2-4fe2-8814-0e6f0a13b7da	ValidationError: Doctor validation failed: dni: DNI is required	POST	/api/v1/doctors	undefined
+15-09-2024	14:46:46	1dd63292-f6a0-4fc8-a753-00519308543d	ValidationError: Doctor validation failed: dni: DNI is required	POST	/api/v1/doctors	undefined
+15-09-2024	14:48:07	c866f6d6-ea5f-4cc7-be75-a394f6c898da	ValidationError: Validation failed: specialities: Doctor should have only valid specialities	PATCH	/api/v1/doctors/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	14:50:41	1969753b-259b-4301-b0a7-099a37c19002	ReferenceError: User is not defined	DELETE	/api/v1/doctors/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	15:48:05	d66b7253-17ee-4aee-a819-eadbae87f8a5	NotFoundError: Document with that ID not found!	GET	/api/v1/patients/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	15:48:11	8625d730-bd51-4d2a-8190-bcdd589802c8	RangeError: Invalid time value	POST	/api/v1/patients	undefined
+15-09-2024	15:50:27	0fb8f35e-7b04-4cc3-82ad-64fc9572f9d0	RangeError: Invalid time value	POST	/api/v1/patients	undefined
+15-09-2024	15:51:06	7a1316aa-da4e-48f1-bcef-8ed06e0af837	ValidationError: Patient validation failed: dni: DNI is required	POST	/api/v1/patients	undefined
+15-09-2024	15:54:35	5acb86d9-452a-4965-b3bb-72f3cf436b93	ValidationError: Patient validation failed: dni: DNI is required	POST	/api/v1/patients	undefined
+15-09-2024	17:04:59	2473d20c-0330-4cf9-8714-f986eea20ab1	NotFoundError: Document with that ID not found!	GET	/api/v1/dossiers/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	17:05:37	6fddef5e-bf46-4da1-8873-376d4cf0b368	SyntaxError: Expected double-quoted property name in JSON at position 352 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:06:07	d8955629-f356-4559-a543-38cd9708a47a	SyntaxError: Expected double-quoted property name in JSON at position 353 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:06:40	0f0415cd-c67d-48f4-838d-51fce950c965	SyntaxError: Expected double-quoted property name in JSON at position 353 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:06:53	63c0fec2-59d4-4a83-bcbe-ed29448f2768	SyntaxError: Expected double-quoted property name in JSON at position 352 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:10:13	5d331066-8f59-4afb-93ff-5df772560aed	SyntaxError: Expected double-quoted property name in JSON at position 352 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:11:28	5718b428-36df-4425-a0ce-c3397c811c86	NotFoundError: Document with that ID not found!	GET	/api/v1/dossiers/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	17:11:31	62f17044-6ab5-4f0b-9586-d73431ba9a30	SyntaxError: Expected double-quoted property name in JSON at position 352 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:13:32	0b9d66d0-37d8-4b95-88c7-06c9328d0ddb	MongoServerError: E11000 duplicate key error collection: healthCare.doctors index: dni_1 dup key: { dni: "0801-1973-01542" }	POST	/api/v1/doctors	undefined
+15-09-2024	17:14:33	2f00aff4-f53e-4c21-81c0-e9a4c99493f9	SyntaxError: Expected double-quoted property name in JSON at position 352 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:15:06	63a1e40a-e4c0-4c9a-86a6-c6177ecab952	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:16:48	55eb23b7-5301-4f73-bb23-52bf1ca80232	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:19:44	276e69cb-70a7-43b7-83e5-4541c0e12785	SyntaxError: Expected double-quoted property name in JSON at position 28 (line 3 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:20:04	47897faf-1991-445a-8e19-574655ab0606	SyntaxError: Expected double-quoted property name in JSON at position 344 (line 12 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:21:45	ed0f6511-a783-4cef-813f-5cb1d3542363	TypeError: Cannot read properties of undefined (reading 'substring')	POST	/api/v1/dossiers	undefined
+15-09-2024	17:22:25	96b00d51-ad90-492d-ae04-6d5143121696	SyntaxError: Expected double-quoted property name in JSON at position 28 (line 3 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:26:00	19747cd9-42ee-4bc6-8357-646625eb93a2	SyntaxError: Expected double-quoted property name in JSON at position 28 (line 3 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:26:22	7f1ec0c6-9720-4298-a5ba-7d713c89aebe	SyntaxError: Expected double-quoted property name in JSON at position 28 (line 3 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:29:31	aaa90cae-9086-4946-beea-ef98d70e4d51	SyntaxError: Expected double-quoted property name in JSON at position 28 (line 3 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:32:04	4e6ddbbc-ee4d-4c8b-9187-956716f4e597	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:33:32	34ad6baf-fa66-4ade-85a6-9f84547aec83	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:37:35	c4bac061-91a0-4909-b695-0f5e79906020	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossier	undefined
+15-09-2024	17:43:52	948aacde-e928-4c36-aa0e-0b145529061a	SyntaxError: Expected double-quoted property name in JSON at position 370 (line 13 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:45:03	b2a489a3-cefd-4ac2-ae6b-457f3ac6af5c	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:45:08	3967bbe1-8289-479c-81e1-232a822bd47e	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:45:37	2ddf68b5-cc7d-4097-9d6e-3065ab96e76c	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:46:47	ff6bece9-f410-47b0-97e4-814dc2a5133c	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:50:16	22c5592a-f74b-410e-bd8f-df42b759f807	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:51:19	ce6de632-d50d-4fdb-97ad-629c3355465d	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:51:26	4eb36c7e-53b8-423e-a6e1-c944b16f3655	SyntaxError: Expected double-quoted property name in JSON at position 339 (line 12 column 1)	POST	/api/v1/dossiers	undefined
+15-09-2024	17:53:32	c6b82bcc-d039-44b3-aba9-99e1458b3109	NotFoundError: Document with that ID not found!	GET	/api/v1/dossiers/66e747e0db729e1d72ac74f3	undefined
+15-09-2024	17:53:43	349c5689-c94d-435e-8c2e-1f01993d2096	ReferenceError: formattedMeet is not defined	POST	/api/v1/dossiers	undefined
+15-09-2024	17:54:25	b9451c85-7a1f-4dbd-9520-9a2db2dadd3a	ValidationError: Dossier validation failed: doctor: A dossier should have a valid doctor, patient: A dossier should have a valid patient	POST	/api/v1/dossiers	undefined
+15-09-2024	17:57:12	a1e05df3-6dfd-47b6-ab19-86e00c1ba362	ValidationError: Validation failed: clinic: A dossier should have a valid clinic	PATCH	/api/v1/dossiers/66e7743d116fdadc329214d1	undefined
+15-09-2024	20:01:28	983ae8ed-5448-45a8-93f6-3451d34b45bf	NotFoundError: Document with that ID not found!	GET	/api/v1/messages/66e757f8dbdefd9b5d59ba63	undefined
+15-09-2024	20:01:49	2855befa-d7a5-4293-98df-f65356e4257a	ValidationError: Message validation failed: email: Email is required	POST	/api/v1/messages	undefined
+15-09-2024	21:39:36	0760fd6f-95d2-4d83-bd18-95a1e63abede	NotFoundError: Document with that ID not found!	GET	/api/v1/appointments/66e7743d116fdadc329214d1	undefined
+15-09-2024	21:41:15	88a4b4c1-433f-4dee-ab50-672577547f82	ValidationError: Appointment validation failed: clinic: Clinic is required	POST	/api/v1/appointments	undefined
+15-09-2024	21:42:52	3f14a4e4-c31d-4c22-bb7b-41d41cdd3be0	ValidationError: Appointment validation failed: clinic: Appointment requires a valid clinic	POST	/api/v1/appointments	undefined
+15-09-2024	21:43:07	ba7396ad-48b4-4e4c-a802-0c9a98eb2434	ValidationError: Appointment validation failed: clinic: Appointment requires a valid clinic	POST	/api/v1/appointments	undefined
+15-09-2024	21:43:09	bca399bd-3f6a-4a48-9106-9c62b59ede73	ValidationError: Appointment validation failed: clinic: Appointment requires a valid clinic	POST	/api/v1/appointments	undefined
+15-09-2024	21:43:18	2bf06d69-84c9-41e1-82d8-c531f6d3cb88	ValidationError: Appointment validation failed: doctor: Appointment requires a valid doctor	POST	/api/v1/appointments	undefined
+15-09-2024	21:43:30	1ca54888-750f-4d80-bbea-d5c208c3a538	ValidationError: Appointment validation failed: status: Appointment requires a valid status	POST	/api/v1/appointments	undefined
+15-09-2024	21:44:42	700b7370-e321-402e-9081-97147ef921eb	NotFoundError: Document with that ID not found!	DELETE	/api/v1/appointments/66e7a9678713df7682cf30f2	undefined
+15-09-2024	21:46:50	d3fe1c6a-0c11-4fc0-b999-5caec64ff84f	NotFoundError: Document with that ID not found!	GET	/api/v1/appointments/66e7a98f8713df7682cf30f9	undefined
+16-09-2024	09:10:25	e5abadad-f125-4be7-bbb8-ce324a910bd3	ValidationError: Message validation failed: dateTime: Cast to date failed for value "09/16/2024 09:09:79" (type string) at path "dateTime"	POST	/api/v1/messages	undefined
+16-09-2024	09:10:53	4210877f-6ed5-49ff-9933-288a32ccd3ec	ValidationError: Message validation failed: dateTime: Cast to date failed for value "09/16/2024 09:09:65" (type string) at path "dateTime"	POST	/api/v1/messages	undefined
+16-09-2024	09:14:01	18377efa-4efc-4396-918a-6a68461bd35f	ValidationError: Message validation failed: dateTime: Cast to date failed for value "09/16/2024 09:09:64" (type string) at path "dateTime"	POST	/api/v1/messages	undefined
+16-09-2024	09:16:05	01c161c3-37ad-4553-b002-c1399158be6d	ValidationError: Message validation failed: dateTime: Schedule must have more or equal than 20 characters	POST	/api/v1/messages	undefined
+16-09-2024	09:17:51	b64debf1-c4bf-4200-b059-b3d5ff547799	ValidationError: Message validation failed: dateTime: Schedule must have more or equal than 20 characters	POST	/api/v1/messages	undefined
+16-09-2024	09:19:03	d6e3bb66-3677-40d0-8b63-d9d195ad765e	ValidationError: Message validation failed: dateTime: Schedule must have more or equal than 20 characters	POST	/api/v1/messages	undefined
+16-09-2024	09:20:27	184bebc1-077f-47a8-b99c-e12349dc9feb	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [DD/MM/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:21:23	97a237aa-5d62-40c1-9f16-ebb60023ed56	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [DD/MM/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:23:36	ca12d82e-a0c2-460c-8c5a-5003b08bf795	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "mmaradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	09:23:59	8a3e21fd-489a-41b2-924d-15dc306e7e41	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "mmaradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	09:24:54	fb0ad703-ca9a-4b11-aa69-5ce673ee2181	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [DD/MM/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:25:38	ef6ae6e7-021d-43ea-8f28-a6e7c84179e1	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "mmaradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	09:26:23	bf08fed0-e68f-43e8-be21-b7ca5d99788c	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [MM/DD/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:26:39	ec23ffbb-28df-4df9-b7a2-3bd1651f1aeb	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [MM/DD/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:33:15	7d471c35-71bf-4466-9b6c-0775dca97b06	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [MM/DD/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:48:44	5d0ea13c-1cd8-46d6-8cc3-a93201d609b3	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [MM/DD/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:55:15	de3b724d-f216-4d35-9315-13f5f62d2f2d	ValidationError: Message validation failed: dateTime: Schedule only accepts valid dates [MM/DD/YYYY HH:MM:SS]	POST	/api/v1/messages	undefined
+16-09-2024	09:55:51	9e935666-6057-4196-b246-4ac3f6cf38fb	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "mmaradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	09:57:43	00f99dec-bf7b-449f-b947-47328ae1f44b	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "monserrat.maradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	09:58:02	bc615f17-ac77-45e4-a5a8-59635b0943c3	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "monserrat.maradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	10:08:48	94ac15bf-b22f-477e-9cf0-3bce339240e4	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "monserrat.maradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	10:09:21	c51ead9c-577c-4d87-b569-d291210dd630	MongoServerError: E11000 duplicate key error collection: healthCare.messages index: email_1 dup key: { email: "monserrat.maradiaga@icloud.com" }	POST	/api/v1/messages	undefined
+16-09-2024	10:37:15	10ce58b9-a222-462b-9044-7de357413e24	NotFoundError: Document with that ID not found!	GET	/api/v1/messages/66e85806ed6da21c140a6c4a	undefined
+16-09-2024	10:37:19	74cc39f4-62b5-44e4-964a-fae470944061	ValidationError: Message validation failed: user: Message requires a valid user	POST	/api/v1/messages	undefined
+16-09-2024	10:38:45	a48dd887-e594-4ba8-b897-337301282e3e	ValidationError: Validation failed: user: Message requires a valid user	PATCH	/api/v1/messages/66e85f0122d0e9a6f9dff5e8	undefined
+17-09-2024	15:46:19	1c8fedf6-a607-4be9-b032-2bc93dfb914c	SyntaxError: Expected double-quoted property name in JSON at position 70 (line 4 column 1)	POST	/auth/login	undefined
+17-09-2024	15:57:34	787a000e-b388-476e-bfde-80c9262896fd	ReferenceError: token is not defined	POST	/auth/login	undefined
+17-09-2024	15:58:45	0cae03cd-abba-40e6-a264-495ffd284bd1	ReferenceError: token is not defined	POST	/auth/login	undefined
+17-09-2024	15:59:32	10b1891f-b896-4418-bf40-05a4af994f16	ReferenceError: token is not defined	POST	/auth/login	undefined
+17-09-2024	18:41:22	6a6b95e6-017f-414b-8081-f1f51c4fe705	ObjectParameterError: Parameter "filter" to findOne() must be an object, got "gmaradiaga@icloud.com" (type string)	POST	/auth/login	undefined

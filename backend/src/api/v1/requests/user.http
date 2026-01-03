@@ -1,0 +1,50 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /users
+@userId = /66e5f3b8569d268e89eb07c4
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL USERS
+GET {{api}}{{endpoint}}
+
+### GET ONE USER
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET USER
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "fullname": "Gonzalo Maradiaga",
+    "email": "gmaradiaga@icloud.com",
+    "password": "D3v3l0p3r$",
+    "roles": ["admin", "doctor"],
+    "isActive": true
+}
+
+### UPDATE USER
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "fullname": "Gonzalo Maradiaga Solano",
+    "email": "gonzalo.maradiaga@icloud.com",
+    "password": "D3v3l0p3r",
+    "roles": ["admin"],
+    "isActive": true
+}
+
+### DELETE USER
+DELETE {{api}}{{endpoint}}{{userId}}
+
+### UPLOAD PROFILE
+PATCH {{api}}{{endpoint}}/uploads/profile{{userId}}
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="profile"; filename="../../../../assets/images/profile-min.jpeg"
+Content-Type: image/jpeg
+
+< ./profile-min.jpeg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--

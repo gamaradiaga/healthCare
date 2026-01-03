@@ -1,0 +1,26 @@
+@api = http://localhost:3421
+@endpoint = /auth
+@userId = /66e53defa62823493b3e85d3
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### LOGIN
+POST {{api}}{{endpoint}}/login
+Content-Type: {{contentType}}
+
+{
+    "email": "gmaradiaga@icloud.com",
+    "password": "D3v3l0p3r$"
+}
+
+### REFRESH
+GET {{api}}{{endpoint}}/refresh
+
+### LOGOUT
+POST {{api}}{{endpoint}}/logout
+Content-Type: {{contentType}}
+
+{
+
+}

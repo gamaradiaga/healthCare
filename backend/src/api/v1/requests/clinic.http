@@ -1,0 +1,43 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /clinics
+@userId = /66e71642d770c943a845bbda
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL CLINICS
+GET {{api}}{{endpoint}}
+
+### GET ONE CLINIC
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET CLINIC
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "clinic": "Clínica Uno",
+    "email": "clinicauno@gmail.com",
+    "description": "Descripción de Clínica Uno",
+    "city": "Tegucigalpa",
+    "phone": "(504) 9999-9999",
+    "rooms": 10,
+    "isActive": true
+}
+
+### UPDATE CLINIC
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "clinic": "Clínica Principal",
+    "email": "clinicaprincipal@gmail.com",
+    "description": "Descripción de Clínica Principal",
+    "city": "Tegucigalpa",
+    "phone": "(504) 7777-7777",
+    "rooms": 7,
+    "isActive": true
+}
+
+### DELETE CLINIC
+DELETE {{api}}{{endpoint}}{{userId}}

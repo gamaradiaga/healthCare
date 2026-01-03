@@ -1,0 +1,31 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /genders
+@userId = /66e271a35609b856698f307d
+@contentType = application/json
+@authType = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySW5mbyI6eyJpZCI6IjY2ZTVmM2I4NTY5ZDI2OGU4OWViMDdjNCIsImVtYWlsIjoiZ21hcmFkaWFnYUBpY2xvdWQuY29tIiwiZnVsbG5hbWUiOiJHb256YWxvIE1hcmFkaWFnYSIsInJvbGVzIjpbIjY2ZTJmNzIzOTMzNjMxODNhY2RkMmUzYyIsIjY2ZTM2YTcyNDBlMDRkYWVmZTk4MzhmYiJdfSwiaWF0IjoxNzI2NjI0MjY2LCJleHAiOjE3MjY2MjQzODZ9.KQuUuS5EHjk3QKnMZH0lGsGbgEHNhtMgYIPnVVuZ-zs
+
+### GET ALL GENDERS
+GET {{api}}{{endpoint}}
+Authorization: {{authType}}
+
+### GET ONE GENDER
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET GENDER
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "gender": "tercero"
+}
+
+### UPDATE GENDER
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "gender": "tercerox"
+}
+
+### DELETE GENDER
+DELETE {{api}}{{endpoint}}{{userId}}

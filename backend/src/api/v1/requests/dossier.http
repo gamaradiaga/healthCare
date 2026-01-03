@@ -1,0 +1,51 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /dossiers
+@userId = /66e7743d116fdadc329214d1
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL DOSSIERS
+GET {{api}}{{endpoint}}
+
+### GET ONE DOSSIER
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET DOSSIER
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "meet": "19/10/2024",
+    "basic": "Información básica",
+    "symptoms": "Síntomas",
+    "diagnose": "Diagnóstico",
+    "treatment": "Tratamiento",
+    "notes": "Notas del paciente",
+    "exams": "Exámenes del paciente",
+    "clinic": "Clínica Principal",
+    "doctor": "Gonzalo Maradiaga Solano",
+    "patient": "Rossibel Cáceres",
+    "nextMeet": "23/03/2025"
+}
+
+### UPDATE DOSSIER
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "meet": "19/10/2024",
+    "basic": "Información básica",
+    "symptoms": "Síntomas",
+    "diagnose": "Diagnóstico del paciente",
+    "treatment": "Tratamiento",
+    "notes": "Notas del paciente",
+    "exams": "Exámenes del paciente",
+    "clinic": "Clínica Principal",
+    "doctor": "Gonzalo Maradiaga Solano",
+    "patient": "Rossibel Cáceres",
+    "nextMeet": "23/03/2025"
+}
+
+### DELETE DOSSIER
+DELETE {{api}}{{endpoint}}{{userId}}

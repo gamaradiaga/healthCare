@@ -1,0 +1,31 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /countries
+@userId = /66e28302fa709c9d911a93dd
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL COUNTRIES
+GET {{api}}{{endpoint}}
+
+### GET ONE COUNTRY
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET COUNTRY
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "country": "Honduras"
+}
+
+### UPDATE COUNTRY
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "country": "Hungría"
+}
+
+### DELETE COUNTRY
+DELETE {{api}}{{endpoint}}{{userId}}

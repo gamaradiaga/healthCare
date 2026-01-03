@@ -1,0 +1,51 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /patients
+@userId = /66e757f8dbdefd9b5d59ba63
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL PATIENTS
+GET {{api}}{{endpoint}}
+
+### GET ONE PATIENT
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET PATIENT
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "dni": "0801-1973-01321",
+    "fullname": "Rossibel Cáceres",
+    "email": "rcaceres@icloud.com",
+    "phone": "(504) 9999-9999",
+    "address": "Colonia Miraflores, Call Principal, Casa 2119",
+    "birth": "22/02/1973",
+    "gender": "femenino",
+    "city": "Tegucigalpa",
+    "occupation": "Ocupación Principal",
+    "resume": "Datos del paciente",
+    "isActive": true
+}
+
+### UPDATE PATIENT
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "dni": "0801-1973-01321",
+    "fullname": "Rossibel Cáceres",
+    "email": "rcaceres@icloud.com",
+    "phone": "(504) 9999-9999",
+    "address": "Colonia Miraflores, Call Principal, Casa 2119",
+    "birth": "22/02/1973",
+    "gender": "femenino",
+    "city": "Tegucigalpa",
+    "occupation": "Ocupación Principal",
+    "resume": "Datos del paciente",
+    "isActive": true
+}
+
+### DELETE PATIENT
+DELETE {{api}}{{endpoint}}{{userId}}

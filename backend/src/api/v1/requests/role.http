@@ -1,0 +1,33 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /roles
+@userId = /66e2f72393363183acdd2e3c
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL ROLES
+GET {{api}}{{endpoint}}
+
+### GET ONE ROLE
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET ROLE
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "role": "paciente",
+    "description": "Rol paciente"
+}
+
+### UPDATE ROLE
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "role": "adminx",
+    "description": "Rol administrador2"
+}
+
+### DELETE ROLE
+DELETE {{api}}{{endpoint}}{{userId}}

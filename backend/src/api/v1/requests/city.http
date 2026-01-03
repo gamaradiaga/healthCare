@@ -1,0 +1,33 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /cities
+@userId = /66e53defa62823493b3e85d3
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL CITIES
+GET {{api}}{{endpoint}}
+
+### GET ONE CITY
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET CITY
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "city": "TGA",
+    "country": "Honduras"
+}
+
+### UPDATE CITY
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "city": "Tegucigalpa",
+    "country": "Honduras"
+}
+
+### DELETE CITY
+DELETE {{api}}{{endpoint}}{{userId}}

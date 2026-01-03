@@ -1,0 +1,39 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /appointments
+@userId = /66e7aa318713df7682cf3109
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL APPOINTMENTS
+GET {{api}}{{endpoint}}
+
+### GET ONE APPOINTMENT
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET APPOINTMENT
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "dateTime": "19/02/2024 16:00:00",
+    "clinic": "Clínica Principal",
+    "doctor": "Gonzalo Maradiaga Solano",
+    "patient": "Rossibel Cáceres",
+    "status": "pendiente"
+}
+
+### UPDATE APPOINTMENT
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "dateTime": "19/12/2024 15:30:00",
+    "clinic": "Clínica Principal",
+    "doctor": "Gonzalo Maradiaga Solano",
+    "patient": "Rossibel Cáceres",
+    "status": "pendiente"
+}
+
+### DELETE APPOINTMENT
+DELETE {{api}}{{endpoint}}{{userId}}

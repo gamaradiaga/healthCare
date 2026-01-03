@@ -1,0 +1,33 @@
+@api = http://localhost:3421/api/v1
+@endpoint = /specialities
+@userId = /66e600407eb6581152873a29
+@contentType = application/json
+@authType = Bearer
+@token = x
+
+### GET ALL SPECIALITIES
+GET {{api}}{{endpoint}}
+
+### GET ONE SPECIALITY
+GET {{api}}{{endpoint}}{{userId}}
+
+### SET SPECIALITY
+POST {{api}}{{endpoint}}
+Content-Type: {{contentType}}
+
+{
+    "speciality": "Neurólogo",
+    "description": "Especialidad Neurólogo"
+}
+
+### UPDATE SPECIALITY
+PATCH {{api}}{{endpoint}}{{userId}}
+Content-Type: {{contentType}}
+
+{
+    "speciality": "Neurología",
+    "description": "Especialidad Neurología"
+}
+
+### DELETE ROLE
+DELETE {{api}}{{endpoint}}{{userId}}
